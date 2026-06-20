@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# build output
+dist/
+build/
+out/
+.next/
+.vercel
+.netlify
+
+# hardhat / foundry (if you wire the contract later)
+artifacts/
+cache/
+typechain-types/
+broadcast/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
